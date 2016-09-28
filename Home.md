@@ -10,4 +10,4 @@ Welcome to the cse wiki!
   
 멤버 : 서현범, 박성우  
   
-링크 :  서현범 - alchon.github.io , 박성우 - https://hellogaon.github.io
+링크 :  서현범 - https://alchon.github.io , 박성우 - https://hellogaon.github.io
